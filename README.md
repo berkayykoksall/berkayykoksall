@@ -1,141 +1,130 @@
- <div align="center">
-
 # Berkay Köksal
 
-### IT & Network Technologies Graduate | Software Developer
+**IT & Network Technologies Graduate | Software Developer**
 
-**Istanbul, Türkiye**
+İstanbul, Türkiye
 
-Software Development · IT Infrastructure · Networking · Cybersecurity
+Web tabanlı yazılım geliştirme, işletme yönetim sistemleri, IT desteği ve dijital çözümler üzerine çalışıyorum. İhtiyaca özel web siteleri ve yazılım sistemleri geliştiriyor; teknik altyapı, dijital görünürlük ve operasyonel süreçler için çözümler sunuyorum.
 
-[LinkedIn](https://www.linkedin.com/in/berkayykoksal)
+## Hakkımda
 
-</div>
+İstanbul Topkapı Üniversitesi İnternet ve Ağ Teknolojileri ön lisans programından mezun oldum. Logo Yazılım bünyesinde sistem operasyonları alanında staj deneyimi edindim ve Letonya'da uluslararası eğitim ve çalışma deneyimi kazandım.
 
----
+2021 yılından bu yana web uygulamaları, işletme yönetim sistemleri ve özel yazılım projeleri üzerinde çalışıyorum. Yazılım geliştirmenin yanı sıra sistem yönetimi, ağ teknolojileri, siber güvenlik ve yapay zekâ alanlarıyla ilgileniyorum.
 
-## About Me
+## Projeler
 
-I am an IT and Network Technologies graduate with an academic background in information systems and practical experience across software development, system operations and international work environments.
+Projelerin kapsamını, özelliklerini ve gerçek ekran görüntülerini incelemek için ilgili proje bağlantılarını ziyaret edebilirsiniz.
 
-I hold an Associate Degree in Internet and Network Technologies from **Istanbul Topkapi University**, where I graduated with a GPA of **3.00/4.00**.
+### RaporFlow
+**Tamamlandı**
 
-I completed a system operations internship at **Logo Software** and gained international education and professional experience in Latvia.
+Tarayıcı tabanlı, yerel öncelikli (local-first) operasyonel raporlama ve belge yönetim uygulaması. Yapılandırılmış görev ve kaza raporları, gelişmiş arama, A4 PDF üretimi, revizyon geçmişi, ek dosyalar, CSV dışa aktarma ve JSON yedekleme/içe aktarma özellikleri sunar.
 
-Since 2021, I have been developing web applications, business management platforms and custom software solutions, focusing on practical functionality, structured architecture and user-oriented design.
+**Teknolojiler:** JavaScript, HTML, CSS, A4 PDF, CSV, JSON, LocalStorage
 
-My professional interests include software engineering, IT infrastructure, system administration, network technologies, cybersecurity and artificial intelligence.
-
-## Selected Projects
+- [Etkileşimli Demo](https://berkayykoksall.github.io/RaporFlow/app.html?demo=1)
+- [Proje Sayfası](https://berkayykoksall.github.io/RaporFlow/)
+- [GitHub](https://github.com/berkayykoksall/RaporFlow)
 
 ### AutoSuite Garage
+**Tamamlandı**
 
-**Automotive Service Management & Commercial Licensing Platform**
+Otomotiv servis ve garaj yönetimi için geliştirilen web tabanlı yazılım platformu. Müşteri ve satıcı taraflarını birbirinden ayıran yapısıyla müşteri işlemleri, servis operasyonları ve lisans yönetimi süreçlerini kapsar.
 
-A dual-portal software platform designed to manage automotive service operations and commercial licensing through separate application environments.
+**Teknolojiler:** JavaScript, HTML, CSS, Node.js, PostgreSQL
 
-Key areas:
-- Customer and vehicle management.
-- Appointment and work order management.
-- Sales and service operations.
-- Centralized licensing and subscription management.
-- Separate seller and customer application environments.
+- [Proje Detayları](https://berkaykoksal.com.tr/)
 
-**Technology Stack:** Node.js · Express.js · PostgreSQL · JavaScript · HTML · CSS
+### Aurevan
+**Tamamlandı**
 
-### Aurevan Casino
+AUREVAN markasıyla ilişkili dijital platform ve web projesi. Markanın dijital ihtiyaçlarına yönelik web tabanlı çözümler ve platform geliştirme çalışmaları içerir.
 
-**Business & Membership Management Platform**
+**Teknolojiler:** Web Platform Geliştirme
 
-A custom management platform focused on membership services, digital menus, access control and administrative operations.
+- [Proje Detayları](https://berkaykoksal.com.tr/)
 
-Key areas:
-- Membership management.
-- Digital menu infrastructure.
-- Access control workflows.
-- Centralized administration dashboard.
+### AI Trading Desk
+**Geliştirme Aşamasında**
 
-**Technology Stack:** Next.js · TypeScript · Prisma · PostgreSQL · Vercel
+Yerel yapay zekâ destekli piyasa analizi ve araştırma projesi. Piyasa gözlemi, geriye dönük test, sanal işlem (paper trading) ve borsa test ağı süreçlerini birbirinden ayrı aşamalar olarak ele alır. Otonom gerçek para işlemleri devre dışıdır.
 
-### Automated Report Generation System
+**Odak Alanları:** Kripto, BIST, yapay zekâ, piyasa analizi, risk yönetimi, geriye dönük test
 
-**Operational Reporting & Document Management**
+- [Proje Detayları](https://berkaykoksal.com.tr/)
 
-A browser-based application developed to streamline standardized report creation, record management and document workflows.
+## Hizmetler
 
-Key areas:
-- Structured report generation.
-- Searchable record archive.
-- PDF document generation.
-- JSON data import and export.
-- Browser-based local data storage.
+Bireysel ihtiyaçlara ve işletmelerin çalışma süreçlerine yönelik dijital ve teknik çözümler sunuyorum.
 
-**Technology Stack:** JavaScript · HTML · CSS · JSON
-
-[**Live Application**](https://berkayykoksall.github.io/parking-panel/)
-
-## Technical Skills
-
-| Domain | Technologies |
+| Hizmet | Açıklama |
 |---|---|
-| Web Development | HTML5, CSS3, JavaScript, TypeScript |
-| Application Development | Node.js, Express.js, Next.js |
-| Databases & ORM | PostgreSQL, Microsoft SQL Server, Prisma |
-| Programming | Python, Java, SQL |
-| Systems Administration | Windows Server, Active Directory, Linux |
-| Networking | TCP/IP, DNS, Network Fundamentals |
-| Development Tools | Git, GitHub, Visual Studio Code, Vercel |
+| **Özel Web Sitesi Geliştirme** | Kişi, marka ve işletmelere özel, ihtiyaca uygun web siteleri ve dijital platformlar. |
+| **Özel Yazılım ve Yönetim Sistemleri** | İşletmelere yönelik yönetim panelleri, takip sistemleri ve iş süreçlerini kolaylaştıran web uygulamaları. |
+| **IT ve Teknik Destek** | Bilgisayar, yazılım, sistem ve ağ altyapısıyla ilgili teknik destek ve sorun giderme. |
+| **SEO Optimizasyonu** | Web sitelerinin arama motoru görünürlüğünü ve teknik SEO altyapısını iyileştirme. |
+| **Sosyal Medya Yönetimi** | Dijital hesapların yönetimi, içerik planlama ve çevrim içi marka görünürlüğü çalışmaları. |
+| **Web Sitesi Bakım ve Güncelleme** | Mevcut web sitelerinin güncellenmesi, düzenlenmesi ve teknik bakımının yapılması. |
 
-## Education
+## Teknik Yetkinlikler
 
-**Associate Degree — Internet and Network Technologies**
+**Web Geliştirme**
+- HTML, CSS, JavaScript, TypeScript
+- Node.js, Express.js, Next.js
 
-Istanbul Topkapi University
+**Veritabanı ve Veri Yönetimi**
+- PostgreSQL, Microsoft SQL Server, Prisma
+- SQL, JSON
 
-- GPA: 3.00 / 4.00
+**Programlama**
+- Python, Java
 
-## Professional Experience
+**Sistem ve Ağ Teknolojileri**
+- Windows Server, Active Directory, Linux
+- TCP/IP, DNS, Sistem Yönetimi
 
-**System Operations Intern — Logo Software**
+**Araçlar ve Platformlar**
+- Git, GitHub, Visual Studio Code, Vercel
 
-Completed an internship focused on system operations and gained exposure to professional IT environments and operational workflows.
+**Diğer İlgi Alanları**
+- Siber Güvenlik
+- Yapay Zekâ
+- SEO ve Dijital Görünürlük
+- Sosyal Medya Yönetimi
 
-**International Education & Work Experience — Latvia**
+## Eğitim
 
-Gained international experience in educational and professional environments.
+**İnternet ve Ağ Teknolojileri — Ön Lisans**  
+İstanbul Topkapı Üniversitesi  
+GNO: 3.00 / 4.00
 
-## Certifications & Additional Training
+## Deneyim
 
-- Python Programming I & II — Bilgeİş
-- Advanced Python Programming — BTK Akademi
+**Sistem Operasyonları Stajyeri — Logo Yazılım**
 
-## Professional Interests
+Sistem operasyonları alanında staj deneyimi.
 
-- IT Support & Technical Operations
-- System and Server Administration
-- Network Technologies & Infrastructure
-- Web and Application Development
-- Cybersecurity
-- Artificial Intelligence
+**Uluslararası Eğitim ve Çalışma Deneyimi — Letonya**
 
-## Contact & Professional Opportunities
+Farklı bir ülkede eğitim ve çalışma deneyimi.
 
-I am interested in entry-level opportunities in IT support, system administration, network technologies and software development.
+## Sertifikalar
 
-**LinkedIn:** [linkedin.com/in/berkayykoksal](https://www.linkedin.com/in/berkayykoksal)
+- Python Programlama I — Bilgeİş
+- Python Programlama II — Bilgeİş
+- İleri Seviye Python Programlama — BTK Akademi
+
+## İletişim
+
+Proje geliştirme, özel yazılım, web sitesi çalışmaları, IT desteği veya iş birliği talepleri için benimle iletişime geçebilirsiniz.
+
+- **Web:** [berkaykoksal.com.tr](https://berkaykoksal.com.tr/)
+- **GitHub:** [github.com/berkayykoksall](https://github.com/berkayykoksall)
+- **LinkedIn:** [linkedin.com/in/berkayykoksal](https://www.linkedin.com/in/berkayykoksal)
+- **E-posta:** [iletisim@berkaykoksal.com.tr](mailto:iletisim@berkaykoksal.com.tr)
+- **Alternatif E-posta:** [contact@berkaykoksal.com.tr](mailto:contact@berkaykoksal.com.tr)
 
 ---
 
-<div align="center">
-
-**Berkay Köksal**
-
-IT Infrastructure · Networking · Software Development
-
-*Building practical software solutions and continuously expanding technical expertise.*
-
-</div>
-
----
-
-<sub>Commercial project source code is maintained in private repositories. Project descriptions are provided for portfolio and professional presentation purposes.</sub>
+<sub>Özel geliştirilen ticari projelerin kaynak kodları, proje sahipliği ve dağıtım koşulları doğrultusunda özel depolarda tutulabilir.</sub>
